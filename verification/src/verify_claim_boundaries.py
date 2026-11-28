@@ -10,7 +10,7 @@ required = {
         "The identity",
         "belongs to prior work",
         "fresh hostile source-level audit",
-        "No Lean or Aristotle badge is authorized",
+        "covers finite-tree Jensen and scalar moment algebra",
         "10.5281/zenodo.21875135",
         "exact designated source",
         "visually inspected page by",
@@ -22,7 +22,7 @@ required = {
         "POST_DOI_METADATA_CLOSURE",
         "PASS_HIGH_CONFIDENCE",
         "PRIORITY_AUDIT_PASS_QUALIFIED",
-        "FORMALIZATION_NOT_ATTEMPTED",
+        "FORMALIZATION_PARTIAL",
         "MANUSCRIPT_PASS",
         "PUBLIC_TIMESTAMPED",
         "ALL_RIGHTS_RESERVED",
@@ -78,6 +78,7 @@ for relative, needles in required.items():
 
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 allowed_badges = {
+    "lean.yml": "[![Partial logical-core Lean check](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/lean.yml)",
     "verify.yml": (
         "[![Verify public evidence](https://github.com/DannyExperiments/"
         "random-series-parallel-distance-exponent/actions/workflows/verify.yml/"

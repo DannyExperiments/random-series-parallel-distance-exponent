@@ -112,6 +112,10 @@ def build_bytes() -> bytes:
     payloads["verification/src/verify_claim_boundaries.py"] = (
         ROOT / "release/evidence-inputs/verify_claim_boundaries-v1.txt"
     ).read_bytes()
+    # Rebuild the DOI release from its archived documentation inputs.
+    for archived in ('STATUS.md', 'formalization/README.md', 'formalization/lean/README.md', 'REPRODUCIBILITY.md', 'CLAIMS_EVIDENCE_MATRIX.md'):
+        snapshot = archived.replace("/", "--") + "-v1.txt"
+        payloads[archived] = (ROOT / "release/evidence-inputs" / snapshot).read_bytes()
     payloads["REPLAY_README.md"] = replay_readme()
     names = sorted([*payloads, "BUNDLE_MANIFEST.md", "BUNDLE_SHA256SUMS.txt"])
     payloads["BUNDLE_MANIFEST.md"] = manifest(names)

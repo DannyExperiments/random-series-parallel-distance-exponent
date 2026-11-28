@@ -16,11 +16,11 @@ Public repository gate: `POST_DOI_METADATA_CLOSURE`.
 | Novelty language | `APPARENTLY_NEW_MODERATE_QUALIFIED` | Allowed only with the explicit cutoff and negative-search limitations. |
 | Computation | `NOT_LOAD_BEARING` | The proof is symbolic. No finite experiment is represented as proof. |
 | Manuscript | `MANUSCRIPT_PASS` | The exact designated source passed private-branch CI and the public-`main` PDF workflow. The frozen four-page A4 PDF passed text/privacy checks and page-by-page visual preflight after the audited nonmathematical display-spacing repair. |
-| Formalization | `FORMALIZATION_NOT_ATTEMPTED` | A dependency report and request packet exist; no Lean theorem has been proved. |
+| Formalization | `FORMALIZATION_PARTIAL` | Finite-tree Jensen and the scalar moment invariant are kernel-checked. The spectral characterization remains outside this certificate. |
 | Human review | `PENDING` | No specialist or journal referee report is claimed. |
 | Repository visibility | `PUBLIC_ANONYMOUS_ACCESS_PASS` | The repository and its default `main` branch were opened successfully without authentication. |
 | Public-main CI | `PASS_RELEASE_AND_METADATA_GATED` | Both required workflows passed before the immutable Version 1.0.0 release. This post-DOI metadata-only update must pass the same checks on its exact PR head and final protected `main`. |
-| Automation badges | `ACTIVE_PUBLIC_MAIN_AND_DOI` | Verify and PDF badges report public `main`; the DOI badge resolves to the hash-verified Version 1.0.0 archive. No Lean or Aristotle badge is authorized. |
+| Automation badges | `ACTIVE_PUBLIC_MAIN_AND_DOI` | Verify and PDF badges report public `main`; the DOI badge resolves to the hash-verified Version 1.0.0 archive. The partial Lean badge covers the supporting lemmas listed in the formalization directory. |
 | Branch protection | `CONFIRMED_ACTIVE` | Authenticated GitHub settings show protection for `main`, with pull requests, the two required status checks, up-to-date branches, conversation resolution, linear history, administrator non-bypass, and force-push/deletion prevention enabled. |
 | Publication | `PUBLIC_TIMESTAMPED` | Immutable Version 1.0.0 is published at tag `v1.0.0`, targeting commit `f88c264981224c2e2b28478564e2b5db82668d4d`; all six release assets were re-downloaded and hash-verified. |
 | DOI | `DOI_DEPOSITED` | Version DOI `10.5281/zenodo.21875135` and concept DOI `10.5281/zenodo.21875134` are published and resolve; all six Zenodo files match the immutable GitHub assets. |
@@ -35,5 +35,4 @@ Current machine state: `PASS_HIGH_CONFIDENCE`,
 `PRIORITY_AUDIT_PASS_QUALIFIED`, `MANUSCRIPT_PASS`, and
 `DOI_DEPOSITED`, with public visibility, protected CI, immutable release,
 asset parity, and DOI resolution independently recorded as above. None may be
-strengthened merely because this repository's integrity check passes. No Lean
-or Aristotle badge is authorized.
+strengthened merely because this repository's integrity check passes. See the separate partial Lean certificate for its current scope.
