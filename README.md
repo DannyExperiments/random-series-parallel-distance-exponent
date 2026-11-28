@@ -2,10 +2,10 @@
 
 [![Verify public evidence](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/verify.yml)
 [![PDF build](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/pdf.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/pdf.yml)
+[![Partial logical-core Lean check](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/random-series-parallel-distance-exponent/actions/workflows/lean.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21875135.svg)](https://doi.org/10.5281/zenodo.21875135)
 
-No Lean or Aristotle badge is authorized: no scope-matched theorem is kernel
-checked.
+The [partial Lean certificate](formalization/lean/NetworkTree.lean) covers finite-tree Jensen and scalar moment algebra.
 
 [Paper production status](paper/README.md) ·
 [Paper PDF](paper/manuscript.pdf) ·
@@ -103,8 +103,7 @@ new contribution here.
   result is classified as apparently new with moderate confidence, not as
   historically first; generic nonlinear spectral machinery is prior art.
 - **Computation:** none is load-bearing; the proof is symbolic.
-- **Formalization:** feasibility and a small Aristotle/Lean dependency packet
-  are supplied, but no theorem in this repository is kernel checked.
+- **Formalization:** the scoped certificate and its [replay instructions](formalization/lean/README.md) cover the finite-tree and scalar moment lemmas.
 - **Manuscript:** the exact designated source passed both the pinned
   private-branch PDF workflow and the public-`main` PDF workflow. Its four-page
   A4 PDF was retrieved, frozen, text-scanned, and visually inspected page by
@@ -130,14 +129,14 @@ are recorded in [STATUS.md](STATUS.md) and
 
 ## Automation badges
 
-The two displayed badges report evidence/integrity verification and clean PDF
+The original two workflow badges report evidence/integrity verification and clean PDF
 reconstruction on public `main`. Both workflows passed at the exact
 pre-release base commit `f5c3e0bb888a4e4b796b90729a6fc1cfa0581e96` in
 runs `31302269010` and `31302269014`; their badge images and target pages were
 anonymously tested. The exact activation record and the required release-head
 recheck are in [`release/BADGE_ACTIVATION.md`](release/BADGE_ACTIVATION.md).
 The DOI badge, version DOI, concept DOI, and record were anonymously checked
-after deposit. No Lean or Aristotle badge is displayed.
+after deposit. The partial Lean badge links the current replay of the supporting lemmas.
 
 ## Citation
 

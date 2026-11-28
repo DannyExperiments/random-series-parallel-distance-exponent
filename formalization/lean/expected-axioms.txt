@@ -1,0 +1,6 @@
+'NetworkTree.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkTree.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkTree.concave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkTree.finite_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkTree.mean_one_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkTree.moment_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]

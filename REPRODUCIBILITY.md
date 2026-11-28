@@ -36,5 +36,4 @@ public-default-branch pass authorized the displayed PDF badge, whose image and
 target were anonymously tested. The present local metadata/evidence closure
 must receive its own remote checks after a later push and merge.
 
-No Lean build is currently available. The files in `formalization/` define a
-future partial target; they do not contain or claim a proof.
+The [partial Lean replay](formalization/lean/README.md) checks the finite-tree and scalar moment lemmas on the current branch.
