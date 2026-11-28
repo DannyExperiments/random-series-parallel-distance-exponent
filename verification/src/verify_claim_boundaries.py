@@ -110,7 +110,10 @@ def verify_visible_readme_images(readme_text: str) -> None:
     # collapsed-reference, and shortcut images; any remaining HTML <img>
     # catches quoted or unquoted src forms.  HTML comments were removed above,
     # so dormant examples do not count as visible.
-    unauthorized_image_surface = uncommented
+    diagram = "![How distance branches](visualization/proof.gif)"
+    if uncommented.count(diagram) != 1:
+        raise SystemExit("missing or duplicated 3D recursion diagram")
+    unauthorized_image_surface = uncommented.replace(diagram, "", 1)
     for badge in allowed_badges.values():
         unauthorized_image_surface = unauthorized_image_surface.replace(badge, "", 1)
 
@@ -138,6 +141,8 @@ def digest(relative: str) -> str:
 
 
 immutable_hashes = {
+    "release/evidence-inputs/verify_claim_boundaries-v1.txt":
+        "c8df183436efde97e857f539fa6855e532c0a0d244d60d9545b23fd3d58a9b08",
     "release/RELEASE_ASSET_SHA256SUMS.txt":
         "264254aa4e81f4cfaa2ee69f7aa0660d078231c8ced55d282bcff5033cd007be",
     "release/RELEASE_NOTES_v1.0.0.md":
@@ -175,7 +180,7 @@ forbidden = [
 for path in ROOT.rglob("*"):
     if not path.is_file() or path.name == "SHA256SUMS.txt":
         continue
-    if path.resolve() == Path(__file__).resolve():
+    if path.resolve() in {Path(__file__).resolve(), ROOT / "release/evidence-inputs/verify_claim_boundaries-v1.txt"}:
         continue
     if any(part.startswith(".") for part in path.relative_to(ROOT).parts):
         continue

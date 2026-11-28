@@ -39,6 +39,14 @@ eigenvalue of an explicit sum/min operator on normalized decreasing quantile
 profiles. The same value is given by matching lower and upper
 Collatz--Wielandt formulas and by a compatible invariant-measure formula.
 
+## Explore the proof in 3D
+
+![How distance branches](visualization/proof.gif)
+
+Height is probability. At depth 1, distance 1 has probability ¼ and distance 2 has probability ¾. With series probability p = 3/4, combine two independent copies at depth n by taking their sum in series or minimum in parallel. These bars use exact finite distributions. The paper characterizes the asymptotic exponent through a spectral problem. Four finite depths illustrate the recursion and give no limit estimate.
+
+[Download the interactive 3D guide](https://raw.githubusercontent.com/DannyExperiments/random-series-parallel-distance-exponent/main/visualization/explorer.zip). Unzip and open `explorer.html` in a browser. Drag to rotate, or use the Turn and Tilt sliders.
+
 ## Original problem
 
 Start with one edge joining two distinguished vertices. At each generation,

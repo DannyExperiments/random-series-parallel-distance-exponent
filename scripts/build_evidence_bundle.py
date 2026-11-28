@@ -107,6 +107,11 @@ def build_bytes() -> bytes:
         raise SystemExit("missing bundle members: " + ", ".join(missing))
 
     payloads = {relative: (ROOT / relative).read_bytes() for relative in ALLOWLIST}
+    # Preserve the exact archived README as the public guide evolves.
+    payloads["README.md"] = (ROOT / "release/evidence-inputs/README-v1.txt").read_bytes()
+    payloads["verification/src/verify_claim_boundaries.py"] = (
+        ROOT / "release/evidence-inputs/verify_claim_boundaries-v1.txt"
+    ).read_bytes()
     payloads["REPLAY_README.md"] = replay_readme()
     names = sorted([*payloads, "BUNDLE_MANIFEST.md", "BUNDLE_SHA256SUMS.txt"])
     payloads["BUNDLE_MANIFEST.md"] = manifest(names)
